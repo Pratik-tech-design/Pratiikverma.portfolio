@@ -4,6 +4,8 @@
  */
 
 import { motion } from "motion/react";
+import Lottie from "lottie-react";
+import cloudData from "../../assets/Cloud.json";
 
 export default function SpeechBubble() {
   return (
@@ -16,10 +18,11 @@ export default function SpeechBubble() {
       <div className="relative aspect-[589/448] flex items-center justify-center">
         {/* Cloud Background Asset */}
         <div className="absolute inset-0 z-0 select-none pointer-events-none">
-          <img 
-            src="/src/assets/Cloud.svg" 
-            alt="Thought Cloud" 
-            className="w-full h-full object-contain"
+          <Lottie 
+            animationData={cloudData} 
+            loop={true} 
+            autoplay={true} 
+            className="w-full h-full object-contain" 
           />
         </div>
 
