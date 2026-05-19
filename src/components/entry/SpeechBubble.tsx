@@ -10,10 +10,10 @@ import cloudData from "../../assets/Cloud.json";
 export default function SpeechBubble() {
   return (
     <motion.div
-      initial={{ scale: 0, opacity: 0, x: "-50%", y: 50 }}
-      animate={{ scale: 1, opacity: 1, x: "-50%", y: 0 }}
-      transition={{ delay: 1.8, duration: 0.6, type: "spring" }}
-      className="absolute top-[12%] md:top-[5%] left-[70%] z-40 w-[30vw] max-w-[250px] md:max-w-[450px] lg:max-w-[550px]"
+      initial={{ opacity: 0, scale: 0.8, x: "calc(-50% - 10px)", y: -10 }}
+      animate={{ opacity: 1, scale: 1, x: "-50%", y: 0 }}
+      transition={{ delay: 1.3, duration: 0.5, ease: "easeOut" }}
+      className="absolute top-[12%] md:top-[5%] left-[70%] z-40 w-[50vw] min-w-[50vw] md:w-[30vw] md:min-w-[30vw] max-w-[250px] md:max-w-[450px] lg:max-w-[550px] min-h-[33vh] md:min-h-0"
     >
       <div className="relative aspect-[589/448] flex items-center justify-center">
         {/* Cloud Background Asset */}

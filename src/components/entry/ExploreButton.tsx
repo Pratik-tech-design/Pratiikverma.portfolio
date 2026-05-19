@@ -31,26 +31,23 @@ export default function ExploreButton({ onClick }: ExploreButtonProps) {
             ease: "easeInOut",
           },
         }}
-        className="animate-spring-bounce group relative cursor-pointer outline-none flex items-center justify-center"
+        className="animate-spring-bounce group relative cursor-pointer outline-none flex items-center justify-center min-h-[48px] md:min-h-[98px] py-2 md:py-[14px] px-6 md:px-[40px]"
         style={{
           width: "100%",
           height: "auto",
-          minHeight: "98px",
           borderRadius: "16px",
           backgroundColor: "#f26d00",
           border: "none",
           position: "relative",
-          padding: "14px 40px",
           transformOrigin: "bottom center",
           boxShadow: "0 9px 0 #b35000, 0 14px 12px rgba(0, 0, 0, 0.25)",
         }}
       >
         {/* Typography */}
         <span 
-          className="text-[32px] md:text-[48px]"
+          className="text-[14px] font-medium md:text-[48px] md:font-bold"
           style={{
             fontFamily: '"Nunito", "Comic Sans MS", sans-serif',
-            fontWeight: "bold",
             color: "#FFFFFF",
             textAlign: "center",
             userSelect: "none",

@@ -44,7 +44,7 @@ export default function SecurityGuard() {
         <Lottie 
           animationData={guardAnimation} 
           loop={true} 
-          autoPlay={true}
+          autoplay={true}
           style={{ width: "100%", height: "auto" }}
         />
       </motion.div>

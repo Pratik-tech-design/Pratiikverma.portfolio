@@ -12,9 +12,7 @@ import { useState, useEffect } from "react";
 import Lenis from "lenis";
 import EntryScreen from "./components/entry/EntryScreen";
 import PortfolioPage from "./components/PortfolioPage";
-
-// The generated background image path
-const BG_IMAGE_URL = "/src/assets/BGG.webp";
+import backgroundImage from "./assets/BGG.webp";
 
 export default function App() {
   const [showPortfolio, setShowPortfolio] = useState(false);
@@ -40,7 +38,7 @@ export default function App() {
       {!showPortfolio ? (
         <EntryScreen 
           onEnter={() => setShowPortfolio(true)} 
-          bgImageUrl={BG_IMAGE_URL} 
+          bgImageUrl={backgroundImage} 
         />
       ) : (
         <PortfolioPage />
