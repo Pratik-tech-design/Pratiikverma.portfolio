@@ -112,7 +112,7 @@ export default function EntryScreen({ onEnter, bgImageUrl }: EntryScreenProps) {
         initial={{ scaleX: 0, opacity: 0 }}
         animate={isTransitioning ? { scaleX: 1, opacity: 1 } : {}}
         transition={{ duration: 0.8, delay: 0.2, ease: "circIn" }}
-        className="absolute inset-0 z-50 bg-brand-orange/40 origin-left pointer-events-none"
+        className="absolute inset-0 z-50 bg-[#0e0e0e]/40 origin-left pointer-events-none"
       />
     </div>
   );
