@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&family=Nunito:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-playful: "Fredoka", sans-serif;
+  --font-button: "Nunito", sans-serif;
+  
+  --color-brand-orange: #FF6B00;
+  --color-prison-gray: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 10px rgba(255, 107, 0, 0.5);
+  }
+
+  @keyframes springBounce {
+    0% {
+      transform: translateY(7px) scaleY(0.95);
+      box-shadow: 0 2px 0 #b35000, 0 4px 4px rgba(0, 0, 0, 0.3);
+    }
+    25% {
+      transform: translateY(-4px) scaleY(1.03);
+      box-shadow: 0 13px 0 #b35000, 0 18px 16px rgba(0, 0, 0, 0.15);
+    }
+    50% {
+      transform: translateY(2px) scaleY(0.98);
+      box-shadow: 0 7px 0 #b35000, 0 10px 8px rgba(0, 0, 0, 0.22);
+    }
+    75% {
+      transform: translateY(-1px) scaleY(1.01);
+      box-shadow: 0 10px 0 #b35000, 0 15px 12px rgba(0, 0, 0, 0.18);
+    }
+    100% {
+      transform: translateY(0) scaleY(1);
+      box-shadow: 0 9px 0 #b35000, 0 14px 12px rgba(0, 0, 0, 0.25);
+    }
+  }
+
+  .animate-spring-bounce:active {
+    animation: springBounce 0.6s ease-in-out;
+  }
+}

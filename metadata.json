@@ -1,0 +1,6 @@
+{
+  "name": "Access Granted: The Intro Experience",
+  "description": "A cinematic entry screen for a UX designer portfolio, emphasizing accessibility as a gatekeeper of thoughtful design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
